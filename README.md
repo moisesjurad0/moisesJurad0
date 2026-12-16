@@ -4,7 +4,7 @@
 
 From idea to operation, end to end: Python backends, infrastructure as code and the pipelines that ship them.
 
-[Portfolio](https://moisesjurad0.github.io) · [CV](https://moisesjurad0.github.io/online-cv/) · [LinkedIn](https://www.linkedin.com/in/moisesjurad0/)
+[Portfolio](https://moisesjurad0.github.io) · [CV](https://moisesjurad0.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/moisesjurad0/)
 
 ## Projects
 
