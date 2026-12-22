@@ -34,7 +34,8 @@ jobs:
           filename: metrics/card-light.svg
           output_action: none
           extras_css: |
-            :root { color-scheme: light; }
+            svg { color: #57606a; }
+            h1, h2, h3 { color: #0969da; }
 
       - name: Render dark card
         uses: lowlighter/metrics@latest
@@ -52,7 +53,8 @@ jobs:
           filename: metrics/card-dark.svg
           output_action: none
           extras_css: |
-            :root { color-scheme: dark; }
+            svg { color: #c9d1d9; }
+            h1, h2, h3 { color: #58a6ff; }
 
       - name: Commit cards
         run: |
