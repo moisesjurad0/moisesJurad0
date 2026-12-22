@@ -21,9 +21,11 @@ From idea to operation, end to end: Python backends, infrastructure as code and 
 
 ## Activity
 
-<p>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=moisesjurad0&show_icons=true&layout=compact&theme=highcontrast&cache_seconds=86400"></a>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moisesjurad0&layout=compact&theme=highcontrast&langs_count=8&cache_seconds=86400"></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="metrics/card-dark.svg">
+  <img alt="Top languages and public repositories summary" src="metrics/card-light.svg">
+</picture>
 
-[![GitHub streak](https://streak-stats.demolab.com?user=moisesjurad0&theme=highcontrast)](https://github.com/DenverCoder1/github-readme-streak-stats)
+## How I work
+
+Decisions behind this profile are recorded as short ADRs: [docs/adr](docs/adr/) · design notes: [docs/design/overview.md](docs/design/overview.md).
