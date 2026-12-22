@@ -58,10 +58,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p metrics
+          cp /metrics_renders/metrics/card-light.svg /metrics_renders/metrics/card-dark.svg metrics/
           git add metrics/card-light.svg metrics/card-dark.svg
           if git diff --cached --quiet; then
             echo "No changes"
           else
             git commit -m "chore(metrics): refresh profile cards"
-            git push
+            git pull --rebase origin main
+          git push
           fi
