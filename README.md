@@ -12,7 +12,7 @@ Each one has a design overview and decision records (ADRs) that say why it is bu
 
 | Project | What it is | Docs |
 | --- | --- | --- |
-| [**panoptic-board**](https://github.com/moisesjurad0/panoptic-board) | One page for the person who runs many AI agents: what waits for you, what waits for others, what is running. Python, zero dependencies, MIT, EN/ES. | [design](https://github.com/moisesjurad0/panoptic-board/blob/main/docs/design.md) · [ADRs](https://github.com/moisesjurad0/panoptic-board/tree/main/docs/adr) |
+| [**panoptic-board**](https://github.com/moisesjurad0/panoptic-board) | One page for the person who runs many AI agents: what waits for you, what waits for others, what is running. Python, standard-library core, MIT, EN/ES. | [design](https://github.com/moisesjurad0/panoptic-board/blob/main/docs/design.md) · [ADRs](https://github.com/moisesjurad0/panoptic-board/tree/main/docs/adr) |
 | [**design-and-ship**](https://github.com/moisesjurad0/design-and-ship) | Claude Code plugin for infra and ops changes: measure, design, get a GO, then ship in one clean batch. | [design](https://github.com/moisesjurad0/design-and-ship/blob/main/docs/design/overview.md) · [ADRs](https://github.com/moisesjurad0/design-and-ship/tree/main/docs/adr) |
 | [**moisesjurad0.github.io**](https://github.com/moisesjurad0/moisesjurad0.github.io) | This portfolio: one HTML file, English and Spanish, no build step. | [design](https://github.com/moisesjurad0/moisesjurad0.github.io/blob/main/docs/design.md) · [ADRs](https://github.com/moisesjurad0/moisesjurad0.github.io/tree/main/docs/adr) |
 
