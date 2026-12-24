@@ -4,7 +4,7 @@
 
 # Moises Jurado
 
-**Python Engineer | Backend | DevOps** · Lima, Perú
+**Python Engineer | Backend | DevOps** · Lima, Perú<br>
 De la idea a la operación, de punta a punta: backends en Python, infraestructura como código y los pipelines que los despliegan.
 
 [Portafolio](https://moisesjurad0.github.io) · [CV](https://moisesjurad0.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/moisesjurad0/)
@@ -19,11 +19,11 @@ De la idea a la operación, de punta a punta: backends en Python, infraestructur
 
 Cada uno tiene un documento de diseño y registros de decisiones (ADR) que explican por qué está construido así. Los documentos están en inglés.
 
-| Proyecto | Qué es | Documentos |
-| --- | --- | --- |
-| [**panoptic-board**](https://github.com/moisesjurad0/panoptic-board) | Una página para quien dirige muchos agentes de IA: qué te espera a ti, qué espera a otros y qué está en marcha. Python, núcleo con biblioteca estándar, MIT, EN/ES. | [diseño](https://github.com/moisesjurad0/panoptic-board/blob/main/docs/design/overview.md) · [ADR](https://github.com/moisesjurad0/panoptic-board/tree/main/docs/adr) |
-| [**design-and-ship**](https://github.com/moisesjurad0/design-and-ship) | Plugin de Claude Code para cambios de infraestructura y operaciones: medir, diseñar, obtener un GO y ejecutar en una sola tanda limpia. | [diseño](https://github.com/moisesjurad0/design-and-ship/blob/main/docs/design/overview.md) · [ADR](https://github.com/moisesjurad0/design-and-ship/tree/main/docs/adr) |
-| [**moisesjurad0.github.io**](https://github.com/moisesjurad0/moisesjurad0.github.io) | Este portafolio: un solo archivo HTML, inglés y español, sin paso de compilación. | [diseño](https://github.com/moisesjurad0/moisesjurad0.github.io/blob/main/docs/design/overview.md) · [ADR](https://github.com/moisesjurad0/moisesjurad0.github.io/tree/main/docs/adr) |
+| Proyecto | Qué es · documentos |
+| --- | --- |
+| [**panoptic-board**](https://github.com/moisesjurad0/panoptic-board) | Una página para quien dirige muchos agentes de IA: qué te espera a ti, qué espera a otros y qué está en marcha. Python, núcleo con biblioteca estándar, MIT, EN/ES.<br>[diseño](https://github.com/moisesjurad0/panoptic-board/blob/main/docs/design/overview.md) · [ADR](https://github.com/moisesjurad0/panoptic-board/tree/main/docs/adr) |
+| [**design-and-ship**](https://github.com/moisesjurad0/design-and-ship) | Plugin de Claude Code para cambios de infraestructura y operaciones: medir, diseñar, obtener un GO y ejecutar en una sola tanda limpia.<br>[diseño](https://github.com/moisesjurad0/design-and-ship/blob/main/docs/design/overview.md) · [ADR](https://github.com/moisesjurad0/design-and-ship/tree/main/docs/adr) |
+| [**moisesjurad0.github.io**](https://github.com/moisesjurad0/moisesjurad0.github.io) | Este portafolio: un solo archivo HTML, inglés y español, sin paso de compilación.<br>[diseño](https://github.com/moisesjurad0/moisesjurad0.github.io/blob/main/docs/design/overview.md) · [ADR](https://github.com/moisesjurad0/moisesjurad0.github.io/tree/main/docs/adr) |
 
 ## Stack
 
