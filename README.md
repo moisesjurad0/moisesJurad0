@@ -34,8 +34,8 @@ Each one has a design overview and decision records (ADRs) that say why it is bu
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="metrics/card-dark.svg">
-  <img alt="Top languages and public repositories summary" src="metrics/card-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="card/card-dark.svg">
+  <img alt="Profile card: public repositories, language shares and featured projects" src="card/card-light.svg">
 </picture>
 
 ## How I work
@@ -46,7 +46,7 @@ Decisions behind this profile are recorded as short ADRs: [docs/adr](docs/adr/) 
 
 <div align="center">
 
-**Also by the same author:** [design-and-ship](https://github.com/moisesjurad0/design-and-ship) · [panoptic-board](https://github.com/moisesjurad0/panoptic-board) · [cv](https://github.com/moisesjurad0/cv) · [portfolio](https://github.com/moisesjurad0/moisesjurad0.github.io)
+**Also by the same author:** [design-and-ship](https://github.com/moisesjurad0/design-and-ship) · [panoptic-board](https://github.com/moisesjurad0/panoptic-board) · [profile-card](https://github.com/moisesjurad0/profile-card) · [cv](https://github.com/moisesjurad0/cv) · [portfolio](https://github.com/moisesjurad0/moisesjurad0.github.io)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-moisesjurad0-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moisesjurad0/)
 [![Credly](https://img.shields.io/badge/Credly-certifications-FF6B00?logo=credly&logoColor=white)](https://www.credly.com/users/moisesjurad0)

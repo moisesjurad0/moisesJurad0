@@ -1,6 +1,6 @@
 # ADR 0001: One self-generated metrics card on the profile
 
-- Status: Accepted
+- Status: Superseded by [ADR 0002](0002-profile-card-replaces-metrics.md)
 - Date: 2026-12-21
 
 ## Context

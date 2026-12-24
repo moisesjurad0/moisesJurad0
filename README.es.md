@@ -34,8 +34,8 @@ Cada uno tiene un documento de diseño y registros de decisiones (ADR) que expli
 ## Actividad
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="metrics/card-dark.svg">
-  <img alt="Top languages and public repositories summary" src="metrics/card-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="card/card-dark.svg">
+  <img alt="Tarjeta de perfil: repositorios públicos, porcentajes de lenguajes y proyectos destacados" src="card/card-light.svg">
 </picture>
 
 ## Cómo trabajo
@@ -46,7 +46,7 @@ Las decisiones de este perfil están registradas como ADR breves: [docs/adr](doc
 
 <div align="center">
 
-**Del mismo autor:** [design-and-ship](https://github.com/moisesjurad0/design-and-ship) · [panoptic-board](https://github.com/moisesjurad0/panoptic-board) · [cv](https://github.com/moisesjurad0/cv) · [portafolio](https://github.com/moisesjurad0/moisesjurad0.github.io)
+**Del mismo autor:** [design-and-ship](https://github.com/moisesjurad0/design-and-ship) · [panoptic-board](https://github.com/moisesjurad0/panoptic-board) · [profile-card](https://github.com/moisesjurad0/profile-card) · [cv](https://github.com/moisesjurad0/cv) · [portafolio](https://github.com/moisesjurad0/moisesjurad0.github.io)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-moisesjurad0-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moisesjurad0/)
 [![Credly](https://img.shields.io/badge/Credly-certifications-FF6B00?logo=credly&logoColor=white)](https://www.credly.com/users/moisesjurad0)

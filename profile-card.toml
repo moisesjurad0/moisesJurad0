@@ -1,0 +1,14 @@
+# Real configuration used to draw the example cards in this folder.
+user = "moisesjurad0"
+name = "Moises Jurado"
+role = "Python Engineer | Backend | DevOps"
+
+# The profile repository itself only holds the README, so it is not a project.
+exclude = ["moisesjurad0"]
+
+# Up to six, in this order. Each must be a public, non-fork, non-archived repository.
+featured = ["panoptic-board", "design-and-ship", "moisesjurad0.github.io"]
+
+[languages]
+top = 5
+ignore = []
